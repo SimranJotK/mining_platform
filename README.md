@@ -96,8 +96,6 @@ npm run dev
 
 | Role    | Email                    | Password     |
 |---------|--------------------------|--------------|
-| Creator | creator@platform.local   | Creator@123  |
-| Admin   | admin@platform.local     | Admin@123    |
 | User    | user@platform.local      | User@123     |
 
 ## Security
